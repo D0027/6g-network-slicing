@@ -1,0 +1,21 @@
+condition,allocator,penalty,surgery_viol,v2x_viol
+traffic ×0.8,Equal split,1340.2213,9.3265,6.2506
+traffic ×0.8,Strict priority,661.8412,1.9829,1.4569
+traffic ×0.8,Analytic M/G/1 + DP,330.7842,0.0008,2.4805
+traffic ×0.8,AI allocator,92.291,0.0863,0.9765
+traffic ×1.0,Equal split,3036.8481,28.4426,9.3134
+traffic ×1.0,Strict priority,969.0858,1.6717,1.195
+traffic ×1.0,Analytic M/G/1 + DP,683.2822,0.0038,3.774
+traffic ×1.0,AI allocator,345.873,0.1826,1.4916
+traffic ×1.2,Equal split,4951.8463,49.4335,14.7892
+traffic ×1.2,Strict priority,1277.4451,1.5065,1.4955
+traffic ×1.2,Analytic M/G/1 + DP,1086.0414,0.0113,4.9827
+traffic ×1.2,AI allocator,640.7231,0.1698,1.8068
+traffic ×1.4,Equal split,5827.2845,49.5835,26.8771
+traffic ×1.4,Strict priority,1713.4174,1.7126,5.6883
+traffic ×1.4,Analytic M/G/1 + DP,1375.9515,0.0217,6.4805
+traffic ×1.4,AI allocator,952.1959,0.253,2.0872
+channel −3 dB,Equal split,4784.9462,40.0212,22.4253
+channel −3 dB,Strict priority,1435.0573,1.7664,3.3464
+channel −3 dB,Analytic M/G/1 + DP,1395.0205,0.022,7.8112
+channel −3 dB,AI allocator,898.7201,0.5184,3.4935

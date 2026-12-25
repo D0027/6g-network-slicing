@@ -1,0 +1,16 @@
+bw,allocator,penalty,surgery_viol
+0.6,Strict priority,1745.0674,1.8005
+0.6,Analytic M/G/1 + DP,1560.2978,0.0358
+0.6,AI allocator,1132.9552,0.4247
+0.7,Strict priority,1349.8756,1.7485
+0.7,Analytic M/G/1 + DP,1221.4939,0.0131
+0.7,AI allocator,800.1081,0.2803
+0.8,Strict priority,1108.7721,1.6976
+0.8,Analytic M/G/1 + DP,881.3891,0.0102
+0.8,AI allocator,476.9267,0.207
+0.9,Strict priority,866.5338,1.6383
+0.9,Analytic M/G/1 + DP,541.3784,0.003
+0.9,AI allocator,219.5782,0.1322
+1.0,Strict priority,693.0457,1.6107
+1.0,Analytic M/G/1 + DP,316.1455,0.0008
+1.0,AI allocator,100.0549,0.0573

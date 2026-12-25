@@ -1,0 +1,5 @@
+model,violation MAE (pp),breach AUC,log-p99 MAE,p99 within ×1.5
+M/G/1 formula,10.64675,0.93387,0.87264,34.45933
+Linear regression,17.39674,0.98169,0.90599,25.50267
+Gradient boosting (free),1.38701,0.99637,0.08854,96.446
+Gradient boosting (monotone in share),3.10599,0.98449,0.14519,91.73267

@@ -1,0 +1,16 @@
+set,allocator,penalty
+unseen set 1,Strict priority,1075.0134
+unseen set 1,Analytic M/G/1 + DP,794.227
+unseen set 1,"Learned latency, last load",520.7719
+unseen set 1,AI allocator,423.6101
+unseen set 1,AI gain vs best baseline (%),18.6573
+unseen set 2,Strict priority,1096.1142
+unseen set 2,Analytic M/G/1 + DP,804.6453
+unseen set 2,"Learned latency, last load",542.7904
+unseen set 2,AI allocator,426.4455
+unseen set 2,AI gain vs best baseline (%),21.4346
+unseen set 3,Strict priority,1091.8179
+unseen set 3,Analytic M/G/1 + DP,743.7299
+unseen set 3,"Learned latency, last load",505.9783
+unseen set 3,AI allocator,407.7254
+unseen set 3,AI gain vs best baseline (%),19.4184

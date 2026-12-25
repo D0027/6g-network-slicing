@@ -1,4 +1,5 @@
 # Delta · AI-native 6G network slicing: a latency predictor and a resource allocator
+[![Live demo](https://img.shields.io/badge/Live%20demo-open%20the%20app-2ee6c8?style=for-the-badge&logo=streamlit&logoColor=white)](https://6g-network-slicing-027.streamlit.app/)
 
 A 6G cell has one block of spectrum and very different customers: a **remote-surgery** link that breaks if a packet is 10 ms late, an autonomous-driving link on a fast-fading channel, **VR** that needs 20 ms, a swarm of **IoT sensors** that report all at once every 30 seconds, and **video streaming** that can wait a second and a half. *Network slicing* splits the spectrum between them. Split it badly and the surgeon's video freezes. Over-protect the critical slice and the rest starve.
 
